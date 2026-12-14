@@ -37,12 +37,12 @@ Self-hosted on a Hetzner VPS: systemd services, Caddy, Twilio and Telegram gatew
 
 - **WarTable.ai, founding engineer.** Built Athena, the in-app agent: a custom harness that let users connect any of about 3,000 apps through Pipedream's MCP servers, with per-tool MCP controls, RAG over users' docs (ChromaDB) and memory across conversations (Mem0). Also a concurrent multi-agent evaluator, Stripe usage billing, Google and Microsoft sign-in, and GCP infra and CI/CD across 3 repos. I found and fixed a cost-tracking bug that was missing most of our LLM spend, and added reconciliation against the provider.
 - **HYVV, sole engineer.** Rewrote the product: Next.js frontend, Python/Flask backend on the OpenAI Agents SDK, pytest suite, CI and release deploys to Cloud Run.
-- **Colorado State, research assistant.** Built the bibliography check for RamDesk, CSU's grading platform. It has run 36K+ integrity checks. Also robotics at the HAPI Lab: an autonomous Fetch robot demo with my own YOLO component.
+- **Colorado State, research assistant.** Built the bibliography check for RamDesk, CSU's grading platform. It has checked more than 1,000 student papers. Also robotics at the HAPI Lab: an autonomous Fetch robot demo with my own YOLO component.
 - **U.S. Marine Corps, utilities engineer.** Planned and ran field power for a 200-person command element. Held the Operations Staff NCO billet as a Corporal.
 
 ## live
 
-- [RamDesk](https://ramdesk.colostate.edu): CSU's grading platform. I built its bibliography checker, which searches the web to verify citations. It runs as part of the Integrity Check system, currently at 36,000+ runs.
+- [RamDesk](https://ramdesk.colostate.edu): CSU's grading platform. I built its bibliography checker, which searches the web to verify citations. It runs on every essay RamDesk's Inspect tool checks and has checked more than 1,000 student papers.
 - [Pipedream](https://github.com/PipedreamHQ/pipedream/pull/19984): merged open-source contribution to the integration platform WarTable's agent used for app connections
 - [malonedigs.com](https://malonedigs.com): Next.js site I built and run for a local excavation business
 - [chunky-radar](https://chunky-radar.vercel.app): Dwarf Fortress-style live flight tracker, pixel map and CRT UI ([code](https://github.com/19tylermalone94/chunky-radar))
